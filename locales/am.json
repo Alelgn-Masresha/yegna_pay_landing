@@ -1,0 +1,91 @@
+{
+    "header": {
+        "personal": "የግል",
+        "business": "ቢዝነስ",
+        "developer": "ገንቢ",
+        "getApp": "መተግበሪያውን ያግኙ"
+    },
+    "hero": {
+        "newBadge": "አዲስ፡ የኛ ክፍያ 2.0 ደርሷል",
+        "title": "የዲጂታል \n አብዮት",
+        "description": "ከመርካቶ ግርግር እስከ አዲስ አበባ የቴክኖሎጂ ማዕከላት ድረስ የኛ ክፍያ የኢትዮጵያን የፋይናንስ የወደፊት ሁኔታ በማጠናከር ላይ ነው።",
+        "getStarted": "በነፃ ይጀምሩ",
+        "mockup": {
+            "totalBalance": "አጠቃላይ ቀሪ ሂሳብ",
+            "currency": "ብር",
+            "send": "ላክ",
+            "receive": "ተቀበል",
+            "transactions": "ግብይቶች"
+        }
+    },
+    "productIntro": {
+        "title": "እንኳን ወደ \n አዲሱ መተግበሪያችን በደህና መጡ",
+        "subtitle": "የኛ \n 2.0",
+        "description1": "ቀጣዩ የክፍያ ዝግመተ ለውጥ እዚህ አለ። ፈጣን፣ ይበልጥ ቀልጣፋ እና ማራኪ እንዲሆን የኛ ክፍያን ከመሠረቱ ሙሉ በሙሉ ቀይረነዋል። የመጨረሻውን የፋይናንስ ልምድ ለእርስዎ ለመስጠት እያንዳንዱ ዝርዝር በጥንቃቄ ታይቷል።",
+        "description2": "ቦሌ በሚገኝ ካፌ ውስጥ ከጓደኞችዎ ጋር ሂሳብ እየተካፈሉ ይሁን ወይም ለጀማሪ ድርጅትዎ ዓለም አቀፍ ግብይቶችን እያስተዳደሩ፣ የኛ ክፍያ 2.0 እርስዎ ስኬታማ ለመሆን የሚያስፈልጉዎት መሣሪያዎች አሉት።"
+    },
+    "features": {
+        "badge": "ዋና ሥነ-ምህዳር",
+        "title": "ለፍጥነት የተሰራ",
+        "highlight": "ዘመናዊት ኢትዮጵያ",
+        "description": "እያንዳንዱ ባህሪ እውነተኛ ችግሮችን ለመፍታት የተነደፈ ነው። ፍጹም የሆነውን መድረክ ለመገንባት ከነጋዴዎች እና ተጠቃሚዎች ጋር በሺዎች የሚቆጠሩ ሰዓታትን አሳልፈናል።",
+        "items": {
+            "fastTransfers": {
+                "title": "ፈጣን ዝውውሮች",
+                "description": "በኢትዮጵያ ውስጥ ገንዘብን ወዲያውኑ ያንቀሳቅሱ። ተጨማሪ መጠበቅ ወይም ወረቀት ማጠናቀቅ የለም።"
+            },
+            "security": {
+                "title": "ከፍተኛ ጥበቃ",
+                "description": "የእርስዎ ንብረቶች በዓለም አቀፍ ደረጃ በሚታወቅ ምስጠራ እና በባዮሜትሪክ ደህንነት የተጠበቁ ናቸው።"
+            },
+            "billPayments": {
+                "title": "የክፍያ አገልግሎቶች",
+                "description": "የኤሌክትሪክ፣ የውሃ፣ የኢንተርኔት እና የትምህርት ቤት ክፍያዎችን በቀጥታ ከስልክዎ ይክፈሉ።"
+            }
+        },
+        "explore": "ይመርምሩ"
+    },
+    "announcement": {
+        "title": "እዚህ \n አለ \n የኛ \n 2.0",
+        "cardTitle": "አዲስ የፊንቴክ ደረጃ",
+        "cardDescription1": "የኛ ክፍያን ከኪስ ቦርሳ በላይ እንዲሆን ገንብተነዋል። እሱ የእርስዎ የፋይናንስ ቤት ነው። በስሪት 2.0፣ ብልህ በጀት ማውጣትን፣ በግብ ላይ የተመሰረተ ቁጠባን እና አውቶማቲክ የክፍያ ዳሰሳን አስተዋውቀናል።",
+        "cardDescription2": "ተልእኳችን ለእያንዳንዱ ኢትዮጵያዊ የፋይናንስ አቅምን ማምጣት ነው። ከአዲስ አበባ ግርግር ጎዳናዎች እስከ ገጠሩ ፀጥታማ እርሻዎች ድረስ የኛ ክፍያ 2.0 የዕድገት ጓደኛዎ ነው።",
+        "releaseNotes": "የመልቀቂያ ማስታወሻዎችን ያንብቡ"
+    },
+    "contact": {
+        "title": "እርስዎን \n ለመስማት \n ጓጉተናል!",
+        "subtitle": "ስለ መተግበሪያው ተጨማሪ መረጃዎችን በቅርቡ ይጠብቁ።",
+        "pollTitle": "በመተግበሪያው ውስጥ ሌላ ምን ዓይነት ልዩ ባህሪ ማየት ይፈልጋሉ?",
+        "pollOptions": [
+            "ከዘመናዊ የቤት መሣሪያ ጋር ማገናኘት",
+            "አርቲፊሻል ኢንተለጀንስ (AI) ረዳት",
+            "የማህበረሰብ መድረክ",
+            "በባዮሜትሪክ መለያ መግባት"
+        ],
+        "voteStatus": "የመገለጫዎ ስም አይጋራም",
+        "votes": "ድምጾች",
+        "castVote": "ድምጽ ይስጡ",
+        "voteRegistered": "ድምጽ ተመዝግቧል"
+    },
+    "footer": {
+        "reachOut": "ያግኙን!",
+        "addressTitle": "የኛ ክፍያ ዋና መሥሪያ ቤት",
+        "addressLine1": "ቦሌ መንገድ፣ ቢሮ ቁጥር 402",
+        "addressLine2": "አዲስ አበባ፣ ኢትዮጵያ",
+        "copyright": "© 2024 የኛ ክፍያ። የኢትዮጵያ የፋይናንስ የልብ ትርታ።",
+        "links": {
+            "privacy": "የግል ደህንነት",
+            "terms": "ውሎች",
+            "support": "ድጋፍ"
+        }
+    },
+    "chatbot": {
+        "welcome": "ሰላም! እኔ የየኛ ክፍያ ብልህ ረዳት ነኝ። ዛሬ እንዴት ልረዳዎ እችላለሁ?",
+        "error": "ይቅርታ፣ ያንን ማስተናገድ አልቻልኩም። እባክዎ ቆይተው እንደገና ይሞክሩ!",
+        "unavailable": "አገልግሎቱ ለጊዜው አልተገኘም። እባክዎ እንደገና ይሞክሩ።",
+        "title": "ብልህ ረዳት",
+        "status": "ሁልጊዜ ለእርስዎ ዝግጁ",
+        "placeholder": "ማንኛውንም ነገር ይጠይቁኝ...",
+        "systemInstruction": "You are a helpful, enthusiastic financial assistant for Yegna Pay, an Ethiopian fintech app. Keep answers concise, professional, and friendly. Mention features like instant transfers, bill payments, and top-tier security if relevant. You can greet in Amharic (like Selam) but speak mainly Amharic."
+    }
+}

@@ -1,0 +1,92 @@
+{
+    "title": "Yegna Pay | Experience the Future of Payments",
+    "header": {
+        "personal": "Personal",
+        "business": "Business",
+        "developer": "Developer",
+        "getApp": "Get App"
+    },
+    "hero": {
+        "newBadge": "NEW: YEGNA PAY 2.0 IS HERE",
+        "title": "The Digital \n Revolution",
+        "description": "From the bustling markets of Merkato to the tech hubs of Addis, Yegna Pay is empowering Ethiopia's financial future.",
+        "getStarted": "Get Started Free",
+        "mockup": {
+            "totalBalance": "Total Balance",
+            "currency": "ETB",
+            "send": "Send",
+            "receive": "Receive",
+            "transactions": "Transactions"
+        }
+    },
+    "productIntro": {
+        "title": "Welcome to \n our latest app",
+        "subtitle": "YEGNA \n 2.0",
+        "description1": "The next evolution of payment is here. We've completely redesigned Yegna Pay from the ground up to be faster, more intuitive, and more beautiful. Every pixel has been reconsidered to give you the ultimate financial experience.",
+        "description2": "Whether you're splitting a bill with friends at a cafe in Bole or managing international transactions for your startup, Yegna Pay 2.0 has the tools you need to succeed."
+    },
+    "features": {
+        "badge": "Core Ecosystem",
+        "title": "Built for the speed of",
+        "highlight": "Modern Ethiopia",
+        "description": "Every feature is designed to solve real problems. We spent thousands of hours talking to merchants and users to build the perfect platform.",
+        "items": {
+            "fastTransfers": {
+                "title": "FAST TRANSFERS",
+                "description": "Move money instantly across Ethiopia. No more waiting, no more paperwork."
+            },
+            "security": {
+                "title": "TOP-TIER SECURITY",
+                "description": "Your assets are protected by world-class encryption and biometric security."
+            },
+            "billPayments": {
+                "title": "BILL PAYMENTS",
+                "description": "Pay electricity, water, internet, and school fees directly from your phone."
+            }
+        },
+        "explore": "EXPLORE"
+    },
+    "announcement": {
+        "title": "IT'S \n HERE \n YEGNA \n 2.0",
+        "cardTitle": "A new standard in fintech",
+        "cardDescription1": "We've built Yegna Pay to be more than just a wallet. It's your financial home. With version 2.0, we introduce smart budgeting, goal-based savings, and automated bill detection.",
+        "cardDescription2": "Our mission is to bring financial empowerment to every Ethiopian. From the bustling streets of Addis to the quiet fields of the countryside, Yegna Pay 2.0 is your companion in growth.",
+        "releaseNotes": "Read Release Notes"
+    },
+    "contact": {
+        "title": "We're eager \n to hear \n from you!",
+        "subtitle": "Stay tuned for more updates about the app coming your way soon.",
+        "pollTitle": "What other premium feature do you wish to see in the app?",
+        "pollOptions": [
+            "Integration with smart home device",
+            "Built-in AI assistant",
+            "Community forum",
+            "Biometric authentication"
+        ],
+        "voteStatus": "Your profile name won't be shared",
+        "votes": "votes",
+        "castVote": "Cast your vote",
+        "voteRegistered": "Vote Registered"
+    },
+    "footer": {
+        "reachOut": "Reach \n out!",
+        "addressTitle": "Yegna Pay HQ",
+        "addressLine1": "Bole Road, Suite 402",
+        "addressLine2": "Addis Ababa, Ethiopia",
+        "copyright": "© 2024 Yegna Pay. Ethiopia's Financial Heartbeat.",
+        "links": {
+            "privacy": "Privacy",
+            "terms": "Terms",
+            "support": "Support"
+        }
+    },
+    "chatbot": {
+        "welcome": "Hi! I am your Yegna Pay Smart Assistant. How can I help you today?",
+        "error": "I'm sorry, I couldn't process that. Please try again later!",
+        "unavailable": "Service temporarily unavailable. Please try again.",
+        "title": "Smart Assistant",
+        "status": "Always active for you",
+        "placeholder": "Ask me anything...",
+        "systemInstruction": "You are a helpful, enthusiastic financial assistant for Yegna Pay, an Ethiopian fintech app. Keep answers concise, professional, and friendly. Mention features like instant transfers, bill payments, and top-tier security if relevant. You can greet in Amharic (like Selam) but speak mainly English."
+    }
+}

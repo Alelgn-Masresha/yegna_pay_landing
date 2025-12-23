@@ -1,0 +1,15 @@
+@keyframes adjust-aspect {
+    from {
+        aspect-ratio: 4/3;
+    }
+
+    to {
+        aspect-ratio: 2/3;
+    }
+}
+
+.scroll-animate-aspect {
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 20% cover 50%;
+}
